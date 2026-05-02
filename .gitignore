@@ -1,0 +1,47 @@
+# Node / package managers
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build outputs
+dist/
+build/
+*.tsbuildinfo
+
+# Obsidian plugin artifacts (common)
+main.js
+styles.css
+manifest.json
+
+# Source maps (optional)
+*.map
+
+# Environment / secrets
+.env
+.env.*
+*.local
+*.secret
+
+# OS / editor
+.DS_Store
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+.vscode/
+.idea/
+*.iml
+
+# Logs
+logs/
+*.log
+
+# Coverage
+coverage/
+
+# Misc
+.cache/
+.tmp/
+temp/
